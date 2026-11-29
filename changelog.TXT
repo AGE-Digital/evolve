@@ -1,6 +1,14 @@
 === Changelog ===
 
 
+Version  4.3.11
+Date:       29/11/26
+
+- Twitter is now X: new icon and name in the social links and share buttons
+- Fixed (WooCommerce): the show/hide password button appeared as an empty button under the password field
+- Fixed (WooCommerce): missing space above "Return to shop" on the empty cart
+- Fixed: after a theme update, browsers and caching services could keep serving the old stylesheet and scripts. Their addresses now carry the theme version
+
 Version  4.3.10
 Date:       26/11/26
 
