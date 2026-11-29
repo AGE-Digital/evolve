@@ -1,6 +1,11 @@
 === Changelog ===
 
 
+Version  4.3.12
+Date:       29/11/26
+
+- Fixed: the theme removed the version from the addresses of all stylesheets and scripts, so after an update of the theme, a plugin or WordPress, browsers and caching services could keep serving old files. The addresses now keep their version. This completes the fix announced in 4.3.11, which had no effect
+
 Version  4.3.11
 Date:       29/11/26
 
