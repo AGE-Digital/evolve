@@ -567,17 +567,23 @@ add_action( 'wp_enqueue_scripts', 'evolve_scripts' );
     ======================================= */
 
 /*
-    Fix For Servers Which Don't Cache Query Strings
+    Versions In Stylesheet And Script Addresses
     --------------------------------------- */
 
+/**
+ * Up to 3.0.8 / 4.3.11 the theme removed the version from every stylesheet and script address. After an
+ * update of the theme, a plugin or WordPress, browsers and caching services then kept the old files.
+ * The addresses are left as WordPress writes them now. The function stays for child themes that call it.
+ *
+ * @param string $src Address of a stylesheet or script
+ *
+ * @return string
+ */
 function evolve_remove_script_version( $src ) {
 	$parts = explode( '?ver', $src );
 
 	return $parts[0];
 }
-
-add_filter( 'script_loader_src', 'evolve_remove_script_version', 15, 1 );
-add_filter( 'style_loader_src', 'evolve_remove_script_version', 15, 1 );
 
 /*
     Add Button Class To Read More Link
