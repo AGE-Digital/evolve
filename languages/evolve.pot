@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: evolve 4.3.12\n"
+"Project-Id-Version: evolve 4.4.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/evolve\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-29T16:35:57+00:00\n"
+"POT-Creation-Date: 2026-12-13T17:46:38+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: evolve\n"
@@ -183,7 +183,7 @@ msgstr ""
 #: bbpress/form-topic-merge.php:106
 #: bbpress/form-topic-split.php:111
 #: bbpress/form-topic.php:251
-#: functions.php:610
+#: functions.php:611
 #: woocommerce/single-product-reviews.php:81
 msgid "Submit"
 msgstr ""
@@ -848,33 +848,33 @@ msgstr ""
 msgid "Comments are closed"
 msgstr ""
 
-#: functions.php:172
+#: functions.php:173
 msgid "Primary Menu"
 msgstr ""
 
-#: functions.php:173
+#: functions.php:174
 msgid "Sticky Header Menu"
 msgstr ""
 
-#: functions.php:494
+#: functions.php:495
 msgid "You reached the end"
 msgstr ""
 
-#: functions.php:495
+#: functions.php:496
 msgid "Load more items"
 msgstr ""
 
-#: functions.php:594
+#: functions.php:595
 #: inc/template-tags.php:1056
 #: template-parts/post/content-post.php:66
 msgid "Read More"
 msgstr ""
 
-#: functions.php:609
+#: functions.php:610
 msgid "To view this protected content, enter the password below"
 msgstr ""
 
-#: functions.php:610
+#: functions.php:611
 msgid "Password:"
 msgstr ""
 
@@ -2017,7 +2017,7 @@ msgstr ""
 #: inc/admin/customizer/customizer-options.php:3578
 #: inc/admin/customizer/customizer-options.php:3866
 #: inc/admin/customizer/customizer-options.php:4152
-#: inc/admin/customizer/customizer.php:1049
+#: inc/admin/customizer/customizer.php:1054
 msgid "Enabled"
 msgstr ""
 
@@ -2056,7 +2056,7 @@ msgstr ""
 #: inc/admin/customizer/customizer-options.php:3867
 #: inc/admin/customizer/customizer-options.php:4153
 #: inc/admin/customizer/customizer-options.php:4856
-#: inc/admin/customizer/customizer.php:1050
+#: inc/admin/customizer/customizer.php:1055
 msgid "Disabled"
 msgstr ""
 
@@ -3484,31 +3484,32 @@ msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2241
 #: inc/template-tags.php:1206
-msgid "Flickr"
+msgid "Vimeo"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2242
-msgid "Insert your Flickr URL"
+msgid "Insert your Vimeo URL"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2250
-msgid "Linkedin"
+#: inc/template-tags.php:1214
+msgid "Flickr"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2251
-msgid "Insert your Linkedin profile URL"
+msgid "Insert your Flickr URL"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2259
-msgid "Google Plus"
+msgid "Linkedin"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2260
-msgid "Insert your Google Plus profile URL"
+msgid "Insert your Linkedin profile URL"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2268
-#: inc/template-tags.php:1222
+#: inc/template-tags.php:1230
 msgid "Pinterest"
 msgstr ""
 
@@ -3517,7 +3518,7 @@ msgid "Insert your Pinterest profile URL"
 msgstr ""
 
 #: inc/admin/customizer/customizer-options.php:2277
-#: inc/template-tags.php:1230
+#: inc/template-tags.php:1238
 msgid "Tumblr"
 msgstr ""
 
@@ -4567,7 +4568,7 @@ msgstr ""
 msgid "Bootstrap Slider (ACTIVE)"
 msgstr ""
 
-#: inc/admin/customizer/customizer.php:1252
+#: inc/admin/customizer/customizer.php:1272
 msgid "Upgrade to premium"
 msgstr ""
 
@@ -4840,27 +4841,27 @@ msgstr ""
 msgid "Oops, no posts to display! Please check your Post Slider Category Name(s) settings"
 msgstr ""
 
-#: inc/template-tags.php:1214
+#: inc/template-tags.php:1222
 msgid "LinkedIn"
 msgstr ""
 
-#: inc/template-tags.php:1262
+#: inc/template-tags.php:1270
 msgid "Share on X"
 msgstr ""
 
-#: inc/template-tags.php:1270
+#: inc/template-tags.php:1278
 msgid "Share on Facebook"
 msgstr ""
 
-#: inc/template-tags.php:1277
+#: inc/template-tags.php:1285
 msgid "Share on Pinterest"
 msgstr ""
 
-#: inc/template-tags.php:1284
+#: inc/template-tags.php:1292
 msgid "Share by Email"
 msgstr ""
 
-#: inc/template-tags.php:1291
+#: inc/template-tags.php:1299
 msgid "More options"
 msgstr ""
 

@@ -1,6 +1,14 @@
 === Changelog ===
 
 
+Version  4.4.0
+Date:       13/12/26
+
+- New: Vimeo in the social links. It replaces the Google Plus field, which never showed a link on the site (Google Plus is closed)
+- New: shortcodes now work in the Custom Content of the front page builder
+- Speed: the Google Fonts address asks for each font and weight once instead of repeating them, text stays visible while the fonts load, and the connection to the font server opens early. The fonts themselves are unchanged
+- Fixed: the "translation loading was triggered too early" notice on WordPress 6.7 and newer
+
 Version  4.3.12
 Date:       29/11/26
 
