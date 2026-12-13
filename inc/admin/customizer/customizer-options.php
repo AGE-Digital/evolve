@@ -2237,6 +2237,15 @@ if ( ! function_exists( 'evolve_customizer_options' ) ) {
 						)
 					),
 					array(
+						'id'       => 'evl_vimeo',
+						'title'    => esc_attr__( 'Vimeo', 'evolve' ),
+						'subtitle' => esc_attr__( 'Insert your Vimeo URL', 'evolve' ),
+						'type'     => 'text',
+						'required' => array(
+							array( 'evl_social_links', '=', '1' )
+						)
+					),
+					array(
 						'id'       => 'evl_flickr',
 						'title'    => esc_attr__( 'Flickr', 'evolve' ),
 						'subtitle' => esc_attr__( 'Insert your Flickr URL', 'evolve' ),
@@ -2249,15 +2258,6 @@ if ( ! function_exists( 'evolve_customizer_options' ) ) {
 						'id'       => 'evl_linkedin',
 						'title'    => esc_attr__( 'Linkedin', 'evolve' ),
 						'subtitle' => esc_attr__( 'Insert your Linkedin profile URL', 'evolve' ),
-						'type'     => 'text',
-						'required' => array(
-							array( 'evl_social_links', '=', '1' )
-						)
-					),
-					array(
-						'id'       => 'evl_googleplus',
-						'title'    => esc_attr__( 'Google Plus', 'evolve' ),
-						'subtitle' => esc_attr__( 'Insert your Google Plus profile URL', 'evolve' ),
 						'type'     => 'text',
 						'required' => array(
 							array( 'evl_social_links', '=', '1' )

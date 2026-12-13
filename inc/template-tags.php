@@ -1117,10 +1117,10 @@ if ( ! function_exists( 'evolve_social_media_links' ) ) {
 		$newsletter = evolve_theme_mod( 'evl_newsletter', '' );
 		$facebook   = evolve_theme_mod( 'evl_facebook', '' );
 		$twitter_id = evolve_theme_mod( 'evl_twitter_id', '' );
-		$googleplus = evolve_theme_mod( 'evl_googleplus', '' );
 		$instagram  = evolve_theme_mod( 'evl_instagram', '' );
 		$skype      = evolve_theme_mod( 'evl_skype', '' );
 		$youtube    = evolve_theme_mod( 'evl_youtube', '' );
+		$vimeo      = evolve_theme_mod( 'evl_vimeo', '' );
 		$flickr     = evolve_theme_mod( 'evl_flickr', '' );
 		$linkedin   = evolve_theme_mod( 'evl_linkedin', '' );
 		$pinterest  = evolve_theme_mod( 'evl_pinterest', '' );
@@ -1196,6 +1196,14 @@ if ( ! function_exists( 'evolve_social_media_links' ) ) {
                 <li><a target="_blank" href="<?php echo esc_attr( $youtube ); ?>" data-toggle="tooltip"
                        data-placement="bottom"
                        title="<?php esc_attr_e( 'YouTube', 'evolve' ); ?>"><?php echo evolve_get_svg( 'youtube' ); ?></a>
+                </li>
+
+			<?php }
+			if ( ! empty( $vimeo ) ) { ?>
+
+                <li><a target="_blank" href="<?php echo esc_attr( $vimeo ); ?>" data-toggle="tooltip"
+                       data-placement="bottom"
+                       title="<?php esc_attr_e( 'Vimeo', 'evolve' ); ?>"><?php echo evolve_get_svg( 'vimeo' ); ?></a>
                 </li>
 
 			<?php }
