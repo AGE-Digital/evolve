@@ -4875,6 +4875,13 @@ if ( ! function_exists( 'evolve_customizer_options' ) ) {
 						'default'  => '0'
 					),
 					array(
+						'id'       => 'evl_google_fonts_local',
+						'title'    => esc_attr__( 'Load Google Fonts From This Website', 'evolve' ),
+						'subtitle' => esc_attr__( 'Check the box to store the Google Fonts files on this website and load them from here. Your visitors then make no connection to Google to get the fonts', 'evolve' ),
+						'type'     => 'checkbox',
+						'default'  => '0'
+					),
+					array(
 						'id'       => 'evl_fontawesome',
 						'title'    => esc_attr__( 'Disable Font Awesome', 'evolve' ),
 						'subtitle' => esc_attr__( 'Check the box to disable Font Awesome', 'evolve' ),

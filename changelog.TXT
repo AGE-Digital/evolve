@@ -4,6 +4,7 @@
 Version  4.4.0
 Date:       13/12/26
 
+- New: load Google Fonts from your own website (Customize > Extra Settings > Load Google Fonts From This Website). The font files are stored in the uploads folder and your visitors make no connection to Google to get them. Off by default
 - New: Vimeo in the social links. It replaces the Google Plus field, which never showed a link on the site (Google Plus is closed)
 - New: shortcodes now work in the Custom Content of the front page builder
 - Speed: the Google Fonts address asks for each font and weight once instead of repeating them, text stays visible while the fonts load, and the connection to the font server opens early. The fonts themselves are unchanged

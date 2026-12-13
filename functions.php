@@ -773,6 +773,12 @@ require get_parent_theme_file_path( '/inc/front-page-elements.php' );
 require get_parent_theme_file_path( '/inc/admin/customizer/customizer.php' );
 
 /*
+    Google Fonts Stored on This Website
+    ======================================= */
+
+require get_parent_theme_file_path( '/inc/local-fonts.php' );
+
+/*
     Plugins Support
     ======================================= */
 

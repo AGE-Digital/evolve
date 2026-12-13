@@ -1107,6 +1107,17 @@ if ( ! is_customize_preview() ) {
 
 			$protocol = is_ssl() ? "https:" : "http:";
 			global $evolve_list_google_fonts;
+			// Fonts stored on this website: nothing is loaded from Google, also not when the files are missing.
+			if ( function_exists( 'evolve_local_fonts_enabled' ) && evolve_local_fonts_enabled() ) {
+				$local_fonts = evolve_local_fonts_stylesheet( 'https:' . evolve_Kirki::google_webfont_url( $evolve_list_google_fonts ) );
+				if ( $local_fonts ) {
+					wp_register_style( 'evolve-google-fonts', $local_fonts, array() );
+					wp_enqueue_style( 'evolve-google-fonts' );
+				}
+
+				return;
+			}
+
 			wp_register_style( 'evolve-google-fonts', $protocol . evolve_Kirki::google_webfont_url( $evolve_list_google_fonts ), '' );
 			wp_enqueue_style( 'evolve-google-fonts' );
 		}
@@ -1117,7 +1128,7 @@ if ( ! is_customize_preview() ) {
 	// Open the connection to the Google Fonts file server early: the font stylesheet itself is loaded in the footer.
 	if ( ! function_exists( 'evolve_google_fonts_resource_hints' ) ) {
 		function evolve_google_fonts_resource_hints( $urls, $relation_type ) {
-			if ( 'preconnect' === $relation_type && evolve_theme_mod( 'evl_google_fonts', '0' ) != "1" ) {
+			if ( 'preconnect' === $relation_type && evolve_theme_mod( 'evl_google_fonts', '0' ) != "1" && evolve_theme_mod( 'evl_google_fonts_local', '0' ) != "1" ) {
 				$urls[] = array(
 					'href' => 'https://fonts.gstatic.com',
 					'crossorigin',
