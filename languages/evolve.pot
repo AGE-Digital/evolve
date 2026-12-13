@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-13T17:46:38+00:00\n"
+"POT-Creation-Date: 2026-12-13T21:20:26+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: evolve\n"
@@ -878,7 +878,7 @@ msgstr ""
 msgid "Password:"
 msgstr ""
 
-#: header.php:19
+#: header.php:18
 msgid "Skip to main content"
 msgstr ""
 
@@ -4765,6 +4765,8 @@ msgstr ""
 msgid "Show comments"
 msgstr ""
 
+#: inc/template-functions.php:74
+#: inc/template-functions.php:76
 #: inc/template-functions.php:79
 msgid "Primary"
 msgstr ""
@@ -4783,12 +4785,16 @@ msgid "Search"
 msgstr ""
 
 #: inc/template-tags.php:88
+#: searchform.php:11
 #: searchform.php:12
 msgid "Type your search"
 msgstr ""
 
+#: inc/template-tags.php:127
 #: inc/template-tags.php:128
+#: inc/template-tags.php:141
 #: inc/template-tags.php:142
+#: inc/template-tags.php:155
 #: inc/template-tags.php:156
 msgid "Sticky"
 msgstr ""
@@ -5292,6 +5298,7 @@ msgstr ""
 msgid "N/A"
 msgstr ""
 
+#: inc/woocommerce-support.php:2108
 #: inc/woocommerce-support.php:2112
 msgid "Cart"
 msgstr ""
